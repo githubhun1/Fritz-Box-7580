@@ -1,0 +1,659 @@
+Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    0.000000] Linux version 6.18.64 (builder@buildhost) (mips-openwrt-linux-musl-gcc (OpenWrt GCC 15.3.0 toolchain-4c86b2ac6c) 15.3.0, GNU ld (GNU Binutils) 2.46.1) #0 SMP Tue Dec  1 09:19:10 2026
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] CPU0 revision is: 0001a120 (MIPS interAptiv (multi))
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] MIPS: machine is AVM FRITZ!Box 7580
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] Coherence Manager IOCU detected
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] software DMA cache coherency enforced
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] earlycon: lantiq0 at MMIO 0x16600000 (options '')
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] printk: legacy bootconsole [lantiq0] enabled
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] Initrd not found or empty - disabling initrd
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] OF: reserved mem: 0x20000000..0x20000fff (4 KiB) nomap non-reusable vmb@20000000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] OF: reserved mem: 0x20001000..0x200011ff (0 KiB) nomap non-reusable avm-reboot-string@20001000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] OF: reserved mem: 0x20010000..0x2003ffff (192 KiB) nomap non-reusable urlader@20010000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] OF: reserved mem: 0x23800000..0x249fffff (18432 KiB) nomap non-reusable cbm-std-pool@23800000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] OF: reserved mem: 0x24a00000..0x251fffff (8192 KiB) nomap non-reusable cbm-jbo-pool@24a00000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] OF: reserved mem: 0x20100000..0x201fffff (1024 KiB) map non-reusable ramoops@20100000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] OF: reserved mem: 0x20200000..0x204fffff (3072 KiB) nomap non-reusable avm-reserved@20200000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] OF: reserved mem: 0x2dfc0000..0x2dffffff (256 KiB) nomap non-reusable cpunet@2dfc0000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] OF: reserved mem: 0x2e000000..0x2fffffff (32768 KiB) nomap non-reusable bootcore@2e000000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] OF: reserved mem: 0x3dfb0000..0x3dfb0fff (4 KiB) nomap non-reusable shm-rng-seed@3dfb0000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] vmb-smp: VPE topology {2,2} total 4, 4 released by the firmware
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] Primary instruction cache 32kB, VIPT, 4-way, linesize 32 bytes.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] Primary data cache 32kB, 4-way, PIPT, no aliases, linesize 32 bytes
+[Dec 11, 2026, 2:02:22 PM UTC] kern.warn: [    0.000000] MIPS secondary cache 256kB, 8-way, linesize 32 bytes.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] Zone ranges:
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000]   DMA      [mem 0x0000000020000000-0x000000002fffffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000]   Normal   [mem 0x0000000030000000-0x000000003fffffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] Movable zone start for each node
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] Early memory node ranges
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000]   node   0: [mem 0x0000000020000000-0x0000000020000fff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000]   node   0: [mem 0x0000000020002000-0x000000002000ffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000]   node   0: [mem 0x0000000020010000-0x000000002003ffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000]   node   0: [mem 0x0000000020040000-0x00000000201fffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000]   node   0: [mem 0x0000000020200000-0x00000000204fffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000]   node   0: [mem 0x0000000020500000-0x00000000237fffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000]   node   0: [mem 0x0000000023800000-0x00000000251fffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000]   node   0: [mem 0x0000000025200000-0x000000002dfbffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000]   node   0: [mem 0x000000002dfc0000-0x000000002fffffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000]   node   0: [mem 0x0000000030000000-0x000000003dfaffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000]   node   0: [mem 0x000000003dfb0000-0x000000003dfb0fff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000]   node   0: [mem 0x000000003dfb1000-0x000000003fffffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] Initmem setup node 0 [mem 0x0000000020000000-0x000000003fffffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] On node 0, zone DMA: 1 pages in unavailable ranges
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] percpu: Embedded 12 pages/cpu s18896 r8192 d22064 u49152
+[Dec 11, 2026, 2:02:22 PM UTC] kern.debug: [    0.000000] pcpu-alloc: s18896 r8192 d22064 u49152 alloc=12*4096
+[Dec 11, 2026, 2:02:22 PM UTC] kern.debug: [    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    0.000000] Kernel command line: earlycon=lantiq,0x16600000 console=ttyLTQ0,115200n8r
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] printk: log buffer data + meta data: 131072 + 409600 = 540672 bytes
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] Dentry cache hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] Inode-cache hash table entries: 32768 (order: 5, 131072 bytes, linear)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.warn: [    0.000000] ebase(0x200a8000) should better be in KSeg0
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] Writing ErrCtl register=00000000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] Readback ErrCtl register=00000000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 131071
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] mem auto-init: stack:off, heap alloc:off, heap free:off
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] SLUB: HWalign=32, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] rcu: Hierarchical RCU implementation.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] Tracing variant of Tasks RCU enabled.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] RCU Tasks Trace: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] NR_IRQS: 256
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] EIC is off
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] VINT is on
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] irq-mips-gic: Shared interrupt 20 left to the firmware
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] irq-mips-gic: Shared interrupt 21 left to the firmware
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] irq-mips-gic: Shared interrupt 85 left to the firmware
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] CPU Clock: 1000000000Hz  mips_hpt_frequency 500000000Hz
+[Dec 11, 2026, 2:02:22 PM UTC] kern.crit: [    0.000000] timer_probe: no matching timers found
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] clocksource: MIPS: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 3822520893 ns
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.000000] sched_clock: 32 bits at 250 Hz, resolution 4000000ns, wraps every 8589934590000000ns
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.004000] Calibrating delay loop... 663.55 BogoMIPS (lpj=1327104)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.040000] pid_max: default: 32768 minimum: 301
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.052000] Mount-cache hash table entries: 1024 (order: 0, 4096 bytes, linear)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.056000] Mountpoint-cache hash table entries: 1024 (order: 0, 4096 bytes, linear)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.072000] vmb-smp: CCA 5 is coherent, multi-core is fine
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.076000] rcu: Hierarchical SRCU implementation.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.080000] rcu: 	Max phase no-delay instances is 1000.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.084000] smp: Bringing up secondary CPUs ...
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.088000] Primary instruction cache 32kB, VIPT, 4-way, linesize 32 bytes.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.088000] Primary data cache 32kB, 4-way, PIPT, no aliases, linesize 32 bytes
+[Dec 11, 2026, 2:02:22 PM UTC] kern.warn: [    0.088000] MIPS secondary cache 256kB, 8-way, linesize 32 bytes.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.088000] CPU1 revision is: 0001a120 (MIPS interAptiv (multi))
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.120000] Counter synchronization [CPU#0 -> CPU#1]: passed
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.124000] Primary instruction cache 32kB, VIPT, 4-way, linesize 32 bytes.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.124000] Primary data cache 32kB, 4-way, PIPT, no aliases, linesize 32 bytes
+[Dec 11, 2026, 2:02:22 PM UTC] kern.warn: [    0.124000] MIPS secondary cache 256kB, 8-way, linesize 32 bytes.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.124000] CPU2 revision is: 0001a120 (MIPS interAptiv (multi))
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.156000] Counter synchronization [CPU#0 -> CPU#2]: passed
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.160000] Primary instruction cache 32kB, VIPT, 4-way, linesize 32 bytes.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.160000] Primary data cache 32kB, 4-way, PIPT, no aliases, linesize 32 bytes
+[Dec 11, 2026, 2:02:22 PM UTC] kern.warn: [    0.160000] MIPS secondary cache 256kB, 8-way, linesize 32 bytes.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.160000] CPU3 revision is: 0001a120 (MIPS interAptiv (multi))
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.192000] Counter synchronization [CPU#0 -> CPU#3]: passed
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.196000] smp: Brought up 1 node, 4 CPUs
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.200000] Memory: 440076K/524284K available (9376K kernel code, 650K rwdata, 1976K rodata, 1300K init, 234K bss, 82760K reserved, 0K cma-reserved)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.208000] posixtimers hash table entries: 2048 (order: 2, 16384 bytes, linear)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.212000] futex hash table entries: 1024 (32768 bytes on 1 NUMA nodes, total 32 KiB, linear).
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.220000] pinctrl core: initialized pinctrl subsystem
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.224000] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.228000] thermal_sys: Registered thermal governor 'step_wise'
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.228000] pstore: Using crash dump compression: deflate
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.236000] printk: legacy console [ramoops-1] enabled
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.240000] pstore: Registered ramoops as persistent store backend
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.244000] ramoops: using 0x100000@0x20100000, ecc: 0
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.252000] hdma: probe entry cid=1 name=dma1tx reg=0x1a100000 irq=17
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.256000] hdma: probe entry cid=2 name=dma1rx reg=0x1a200000 irq=34
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.260000] hdma: probe entry cid=3 name=dma2tx reg=0x1c100000 irq=47
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.264000] hdma: probe entry cid=4 name=dma2rx reg=0x1c200000 irq=64
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.280000] usbcore: registered new interface driver usbfs
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.284000] usbcore: registered new interface driver hub
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.288000] usbcore: registered new device driver usb
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.292000] clocksource: Switched to clocksource MIPS
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.308000] NET: Registered PF_INET protocol family
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.312000] IP idents hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.320000] tcp_listen_portaddr_hash hash table entries: 512 (order: 0, 4096 bytes, linear)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.328000] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.336000] TCP established hash table entries: 4096 (order: 2, 16384 bytes, linear)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.344000] TCP bind hash table entries: 4096 (order: 4, 65536 bytes, linear)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.348000] TCP: Hash tables configured (established 4096 bind 4096)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.356000] MPTCP token hash table entries: 512 (order: 1, 8192 bytes, linear)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.364000] UDP hash table entries: 256 (order: 2, 14336 bytes, linear)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.368000] UDP-Lite hash table entries: 256 (order: 2, 14336 bytes, linear)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.376000] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.384000] PCI: CLS 0 bytes, default 32
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.388000] workingset: timestamp_bits=14 max_order=17 bucket_order=3
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.396000] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.400000] jffs2: version 2.2 (NAND) (SUMMARY) (LZMA) (RTIME) (CMODE_PRIORITY) (c) 2001-2006 Red Hat, Inc.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.416000] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 252)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.428000] Serial: 8250/16550 driver, 16 ports, IRQ sharing enabled
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.440000] 16600000.serial: ttyLTQ0 at MMIO 0x16600000 (irq = 99, base_baud = 0) is a lantiq,asc
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.448000] printk: legacy console [ttyLTQ0] enabled
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.460000] printk: legacy bootconsole [lantiq0] disabled
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.472000] nand: device found, Manufacturer ID: 0x98, Chip ID: 0xdc
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.476000] nand: Toshiba NAND 512MiB 3,3V 8-bit
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.480000] nand: 512 MiB, SLC, erase size: 256 KiB, page size: 4096, OOB size: 128
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    0.488000] Scanning device for bad blocks
+[Dec 11, 2026, 2:02:22 PM UTC] kern.warn: [    1.008000] Bad eraseblock 1536 at 0x000018000000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.warn: [    1.012000] Bad eraseblock 1537 at 0x000018040000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.warn: [    1.152000] Bad eraseblock 1940 at 0x00001e500000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    1.192000] 5 fixed-partitions partitions found on MTD device nand0
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    1.196000] Creating 5 MTD partitions on "nand0":
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    1.204000] 0x000000000000-0x000000100000 : "urlader"
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    1.208000] 0x000000100000-0x000000500000 : "nand-tffs"
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    1.216000] 0x000000500000-0x000000d00000 : "kernel0"
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    1.220000] 0x000000d00000-0x000001500000 : "kernel1"
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    1.224000] 0x000001500000-0x000020000000 : "ubi"
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.236000] cbm: reserved-memory std-pool resolved @ phys 0x23800000 size 0x1200000 (frm_size=2048 frm_num=9216)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.248000] cbm: reserved-memory jumbo-pool resolved @ phys 0x24a00000 size 0x800000 (frm_size=8192 frm_num=1024)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.256000] hdma: hdma: TOE/DMA3 DMA_ID=0x04024c0a chans=64 ports=1(post-dec) ver=10
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.264000] hdma: hdma: TOE/DMA3 reset done: DMA_CTRL=0x80040202 CPOLL=0x80000180
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.272000] cbm: chiptop parity applied (ipt_endian, ifmux)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.276000] cbm: init_fsqm idx=0 frm_num=9216 OFSC=0x000023ff (lsarng=0x23fe0000 ofsq=0x23fe0000)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.284000] cbm: init_fsqm idx=1 frm_num=1024 OFSC=0x000003ff (lsarng=0x03fe0000 ofsq=0x03fe0000)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.296000] cbm: init_cbm_basic: PHY ADDR STD 0x23800000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.300000] cbm: init_cbm_basic: PHY ADDR JBO 0x24a00000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.304000] cbm: init basic CBM successfully (jsel=0)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.312000] cbm: post-init FSQM0 OFSC=0x000023ff OFSQ=0x23fe0000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.316000] cbm: post-init FSQM1 OFSC=0x000003ff OFSQ=0x03fe0000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.324000] cbm: post-init SBA_0=0x23800000 JBA_0=0x24a00000 CBM_CTRL=0x00000000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.328000] cbm: EQM DMA ports 5-8 seeded (std + jumbo)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.336000] tmu: probe complete, EPOC zeroed at t=4294892631
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.340000] cbm: QIDT whole-table drop-fill done (0x1000 words = qid 255)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.348000] cbm: init_cbm_dqm_cpu_port: idx=2 CFG_CPU_EGP=0x0002010f (EPMAP=2 num_desc=2)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.356000] tmu: egress path built: epn=2 sbid=19 qid=35 (EPMT.EPE=1)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.364000] cbm: CPU ingress QIDT ep0->q35 programmed (512 slots, flowidl 0..1)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.368000] cbm: init_cbm_dqm_cpu_port: idx=1 CFG_CPU_EGP=0x0001010f (EPMAP=1 num_desc=2)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.376000] tmu: egress path built: epn=1 sbid=18 qid=34 (EPMT.EPE=1)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.384000] cbm: init_cbm_dqm_cpu_port: idx=3 CFG_CPU_EGP=0x0003010f (EPMAP=3 num_desc=2)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.392000] tmu: egress path built: epn=3 sbid=20 qid=36 (EPMT.EPE=1)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.400000] cbm: init_cbm_dqm_cpu_port: idx=0 CFG_CPU_EGP=0x0000010f (EPMAP=0 num_desc=0)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.408000] cbm: init_cbm_dqm_cpu_port: idx=1 CFG_CPU_EGP=0x0001010f (EPMAP=1 num_desc=2)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.416000] cbm: init_cbm_dqm_cpu_port: idx=2 CFG_CPU_EGP=0x0002010f (EPMAP=2 num_desc=2)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.424000] cbm: init_cbm_dqm_cpu_port: idx=3 CFG_CPU_EGP=0x0003010f (EPMAP=3 num_desc=2)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.432000] cbm: QIDT ep7->q35 programmed (1024 slots, all dims dontcare)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.436000] cbm: init_cbm_dqm_dma_port: dqp=7 slot=1 CFG_DMA_EGP=0x00070101 (EPMAP=7 DQREQ DQPCEN)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.448000] tmu: egress path built: epn=7 sbid=1 qid=17 (EPMT.EPE=1)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.452000] cbm: dp2 egress preconfigured at probe (deq7/q17/sbid1) before controller enable
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.460000] cbm: init_cbm_dqm_dma_port: dqp=8 slot=2 CFG_DMA_EGP=0x00080101 (EPMAP=8 DQREQ DQPCEN)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.472000] tmu: egress path built: epn=8 sbid=2 qid=18 (EPMT.EPE=1)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.476000] cbm: dp3 egress preconfigured at probe (deq8/q18/sbid2) before controller enable
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.484000] cbm: init_cbm_dqm_dma_port: dqp=9 slot=3 CFG_DMA_EGP=0x00090101 (EPMAP=9 DQREQ DQPCEN)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.492000] tmu: egress path built: epn=9 sbid=3 qid=19 (EPMT.EPE=1)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.500000] cbm: dp4 egress preconfigured at probe (deq9/q19/sbid3) before controller enable
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.508000] cbm: init_cbm_dqm_dma_port: dqp=10 slot=4 CFG_DMA_EGP=0x000a0101 (EPMAP=10 DQREQ DQPCEN)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.516000] tmu: egress path built: epn=10 sbid=4 qid=20 (EPMT.EPE=1)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.524000] cbm: dp5 egress preconfigured at probe (deq10/q20/sbid4) before controller enable
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.532000] cbm: init_cbm_dqm_dma_port: dqp=19 slot=13 CFG_DMA_EGP=0x00130101 (EPMAP=19 DQREQ DQPCEN)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.540000] tmu: egress path built: epn=19 sbid=12 qid=28 (EPMT.EPE=1)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.548000] cbm: dp15 egress preconfigured at probe (deq19/q28/sbid12) before controller enable
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.556000] cbm: controllers enabled (EQM_CTRL=0x00000015 DQM_CTRL=0x00000015)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.564000] cbm: EQM enqueue-delay enabled (EQM_CTRL=0x00000755 want 0x751; DCNTR[0]=0x00000110 want 0x10)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.572000] cbm: init_cbm_dqm_dma_port: dqp=7 slot=1 CFG_DMA_EGP=0x00070101 (EPMAP=7 DQREQ DQPCEN)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.584000] hdma: hdma_port_enable(7): DMA2TX_CBM_P7_CLASS2 CBM-managed, desc@phys 0x1e542000 x2
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.592000] hdma: hdma_port_enable(7): opened DMA2TX_CBM_P7_CLASS2 (cid=3 pid=0 nid=2)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.600000] cbm: DMA2TX ch2 opened at probe-end for deq 7 (AVM order)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.604000] cbm: init_cbm_dqm_dma_port: dqp=8 slot=2 CFG_DMA_EGP=0x00080101 (EPMAP=8 DQREQ DQPCEN)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.616000] hdma: hdma_port_enable(8): DMA2TX_CBM_P8_CLASS3 CBM-managed, desc@phys 0x1e543000 x2
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.624000] hdma: hdma_port_enable(8): opened DMA2TX_CBM_P8_CLASS3 (cid=3 pid=0 nid=3)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.632000] cbm: DMA2TX ch3 opened at probe-end for deq 8 (AVM order)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.636000] cbm: init_cbm_dqm_dma_port: dqp=9 slot=3 CFG_DMA_EGP=0x00090101 (EPMAP=9 DQREQ DQPCEN)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.648000] hdma: hdma_port_enable(9): DMA2TX_CBM_P9_CLASS4 CBM-managed, desc@phys 0x1e544000 x2
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.656000] hdma: hdma_port_enable(9): opened DMA2TX_CBM_P9_CLASS4 (cid=3 pid=0 nid=4)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.664000] cbm: DMA2TX ch4 opened at probe-end for deq 9 (AVM order)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.668000] cbm: init_cbm_dqm_dma_port: dqp=10 slot=4 CFG_DMA_EGP=0x000a0101 (EPMAP=10 DQREQ DQPCEN)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.680000] hdma: hdma_port_enable(10): DMA2TX_CBM_P10_CLASS5 CBM-managed, desc@phys 0x1e545000 x2
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.688000] hdma: hdma_port_enable(10): opened DMA2TX_CBM_P10_CLASS5 (cid=3 pid=0 nid=5)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.696000] cbm: DMA2TX ch5 opened at probe-end for deq 10 (AVM order)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.700000] cbm: init_cbm_dqm_dma_port: dqp=19 slot=13 CFG_DMA_EGP=0x00130101 (EPMAP=19 DQREQ DQPCEN)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.712000] hdma: hdma_port_enable(19): DMA1TX_GSWIP_R_WAN_CBMP19_CLASS15 CBM-managed, desc@phys 0x1e54e000 x2
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.720000] hdma: hdma_port_enable(19): opened DMA1TX_GSWIP_R_WAN_CBMP19_CLASS15 (cid=1 pid=0 nid=15)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.728000] cbm: DMA1TX ch15 opened at probe-end for deq 19 (AVM order)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.736000] cbm: EQM RX chan 67108878 opened (cbm_port 5, std)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.744000] cbm: EQM RX chan 67108879 opened (cbm_port 6, std)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.748000] cbm: EQM RX chan 67108894 opened (cbm_port 5, jumbo)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.752000] cbm: EQM RX chan 67108895 opened (cbm_port 6, jumbo)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.760000] cbm: EQM RX chan 33554432 opened (cbm_port 7, std)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.764000] cbm: EQM RX chan 33554437 opened (cbm_port 8, std)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.772000] cbm: EQM RX chan 33554438 opened (cbm_port 7, jumbo)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.776000] cbm: EQM RX chan 33554443 opened (cbm_port 8, jumbo)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.784000] xrx500-buffer-manager 1e700000.ethernet: 1e700000.ethernet: CBM XRX500 ready (reserved-memory pools 18MiB std / 8MiB jbo)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.796000] xrx500-cbm 1e700000.ethernet:ethernet@0: std-pool at 0x23800000, 9216 segments of 2048 bytes
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.808000] xrx500-cbm 1e700000.ethernet:ethernet@0: jumbo-pool at 0x24a00000, 1024 segments of 8192 bytes
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.816000] xrx500-cbm 1e700000.ethernet:ethernet@0: return port 0: 0x00000107 -> 0x0000010f
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.824000] xrx500-cbm 1e700000.ethernet:ethernet@0: return port 1: 0x00010107 -> 0x0001010f
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.832000] xrx500-cbm 1e700000.ethernet:ethernet@0: return port 2: 0x00020107 -> 0x0002010f
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.840000] xrx500-cbm 1e700000.ethernet:ethernet@0: return port 3: 0x00030107 -> 0x0003010f
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.848000] xrx500-cbm 1e700000.ethernet:ethernet@0: dequeue port 7 configured (0x00070101)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.856000] xrx500-cbm 1e700000.ethernet:ethernet@0: egress path: port 7 block 1 queue 17 input 8
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.868000] xrx500-cbm 1e700000.ethernet:ethernet@0: dequeue port 8 configured (0x00080101)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.876000] xrx500-cbm 1e700000.ethernet:ethernet@0: egress path: port 8 block 2 queue 18 input 16
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.884000] xrx500-cbm 1e700000.ethernet:ethernet@0: dequeue port 9 configured (0x00090101)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.892000] xrx500-cbm 1e700000.ethernet:ethernet@0: egress path: port 9 block 3 queue 19 input 24
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.900000] xrx500-cbm 1e700000.ethernet:ethernet@0: dequeue port 10 configured (0x000a0101)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.908000] xrx500-cbm 1e700000.ethernet:ethernet@0: egress path: port 10 block 4 queue 20 input 32
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.916000] xrx500-cbm 1e700000.ethernet:ethernet@0: channel 2: control 0x00010501 base 0x1e542000 length 2
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.928000] xrx500-cbm 1e700000.ethernet:ethernet@0: channel 3: control 0x00010701 base 0x1e543000 length 2
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.936000] xrx500-cbm 1e700000.ethernet:ethernet@0: channel 4: control 0x00010901 base 0x1e544000 length 2
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.948000] xrx500-cbm 1e700000.ethernet:ethernet@0: channel 5: control 0x00010b01 base 0x1e545000 length 2
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.956000] xrx500-cbm 1e700000.ethernet:ethernet@0: cbm0 port 2 on queue 1: dequeue 7 traffic queue 17 channel 2
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.968000] xrx500-cbm 1e700000.ethernet:ethernet@0: cbm0 port 3 on queue 2: dequeue 8 traffic queue 18 channel 3
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.976000] xrx500-cbm 1e700000.ethernet:ethernet@0: cbm0 port 4 on queue 3: dequeue 9 traffic queue 19 channel 4
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.988000] xrx500-cbm 1e700000.ethernet:ethernet@0: cbm0 port 5 on queue 4: dequeue 10 traffic queue 20 channel 5
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    1.996000] xrx500-cbm 1e700000.ethernet:ethernet@0: cbm0 ready, 9172 free segments
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.008000] xrx500-cbm 1e700000.ethernet:ethernet@1: std-pool at 0x23800000, 9216 segments of 2048 bytes
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.016000] xrx500-cbm 1e700000.ethernet:ethernet@1: jumbo-pool at 0x24a00000, 1024 segments of 8192 bytes
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.024000] xrx500-cbm 1e700000.ethernet:ethernet@1: return port 0: 0x00000107 -> 0x0000010f
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.032000] xrx500-cbm 1e700000.ethernet:ethernet@1: return port 1: 0x00010107 -> 0x0001010f
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.040000] xrx500-cbm 1e700000.ethernet:ethernet@1: return port 2: 0x00020107 -> 0x0002010f
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.052000] xrx500-cbm 1e700000.ethernet:ethernet@1: return port 3: 0x00030107 -> 0x0003010f
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.060000] xrx500-cbm 1e700000.ethernet:ethernet@1: dequeue port 19 configured (0x00130101)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.068000] xrx500-cbm 1e700000.ethernet:ethernet@1: egress path: port 19 block 12 queue 28 input 96
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.076000] xrx500-cbm 1e700000.ethernet:ethernet@1: channel 15: control 0x00050f01 base 0x1e54e000 length 2
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.088000] xrx500-cbm 1e700000.ethernet:ethernet@1: cbm1 port 15 on queue 1: dequeue 19 traffic queue 28 channel 15
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.096000] xrx500-cbm 1e700000.ethernet:ethernet@1: cbm1 ready, 9172 free segments
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.116000] grx500-wdt: tick rate measured 999982500 Hz, clk 1000000000 Hz (delta -17 ppm)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.124000] grx500-wdt: max_hw_heartbeat_ms=3865 pretimeout=4 initial0=0xffffffff
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.128000] grx500-wdt: RCU_IAP_WDT_RST_EN readback=0x0000000f
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.136000] grx500-wdt: RCU_IAP_WDT_RST_STAT=0x20000008 bootstatus=0x0
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.140000] grx500-wdt: VP0 WD_CONFIG0=0x00000022 after writing WDINTR back: WDINTR reads 0 after writing 1 (write-1-to-clear, or not implemented)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.156000] grx500-wdt: VP1 WD_CONFIG0=0x00000022 after writing WDINTR back: WDINTR reads 0 after writing 1 (write-1-to-clear, or not implemented)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.168000] grx500-wdt: VP2 WD_CONFIG0=0x00000022 after writing WDINTR back: WDINTR reads 0 after writing 1 (write-1-to-clear, or not implemented)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.180000] grx500-wdt: VP3 WD_CONFIG0=0x00000022 after writing WDINTR back: WDINTR reads 0 after writing 1 (write-1-to-clear, or not implemented)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.196000] grx500-wdt: pretimeout irq 103
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.200000] NET: Registered PF_INET6 protocol family
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.204000] Segment Routing with IPv6
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.208000] In-situ OAM (IOAM) with IPv6
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.212000] NET: Registered PF_PACKET protocol family
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.216000] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.228000] 8021q: 802.1Q VLAN Support v1.8
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.264000] intel-gw-pcie 18900000.pcie: host bridge /pcie@18900000 ranges:
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.272000] intel-gw-pcie 18900000.pcie:      MEM 0x00b8000000..0x00baffffff -> 0x00b8000000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.280000] intel-gw-pcie 18900000.pcie: config reg[1] 0xbb000000 == cpu 0xbb000000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.280000] ; no fixup was ever needed for this devicetree
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.292000] intel-gw-pcie 18900000.pcie: chiptop endian 0x4c: 0x0000c221 (in bit 5 swap 1, out bit 4 swap 0)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.504000] intel-gw-pcie 18900000.pcie: PCIe Gen.2 x1 link up
+[Dec 11, 2026, 2:02:22 PM UTC] kern.err: [    2.508000] intel-gw-pcie 18900000.pcie: No iATU regions found
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.608000] intel-gw-pcie 18900000.pcie: PCIe Gen.2 x1 link up
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.612000] intel-gw-pcie 18900000.pcie: PCI host bridge to bus 0000:00
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.616000] pci_bus 0000:00: root bus resource [bus 00-07]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.624000] pci_bus 0000:00: root bus resource [mem 0xb8000000-0xbaffffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.628000] pci 0000:00:00.0: [1bef:0030] type 01 class 0x060400 PCIe Root Port
+[Dec 11, 2026, 2:02:22 PM UTC] kern.warn: [    2.636000] pci_bus 0000:00: 2-byte config write to 0000:00:00.0 offset 0x4 may corrupt adjacent RW1C bits
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.648000] pci 0000:00:00.0: PCI bridge to [bus 01-ff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.652000] pci 0000:00:00.0:   bridge window [io  0x0000-0x0fff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.656000] pci 0000:00:00.0:   bridge window [mem 0x00000000-0x000fffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.664000] pci 0000:00:00.0:   bridge window [mem 0x00000000-0x000fffff pref]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.672000] pci 0000:00:00.0: supports D1 D2
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.676000] pci 0000:00:00.0: PME# supported from D0 D1 D3hot D3cold
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.684000] pci 0000:01:00.0: [168c:0046] type 00 class 0x028000 PCIe Endpoint
+[Dec 11, 2026, 2:02:22 PM UTC] kern.warn: [    2.688000] pci_bus 0000:01: 2-byte config write to 0000:01:00.0 offset 0x4 may corrupt adjacent RW1C bits
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.700000] pci 0000:01:00.0: BAR 0 [mem 0x00000000-0x001fffff 64bit]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.704000] pci 0000:01:00.0: PME# supported from D0 D3hot D3cold
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.712000] pci 0000:00:00.0: PCI bridge to [bus 01-07]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.716000] pci_bus 0000:01: busn_res: [bus 01-07] end is updated to 01
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.724000] pci 0000:00:00.0: disabling bridge window [mem 0x00000000-0x000fffff pref] to [bus 01] (unused)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.732000] pci 0000:00:00.0: bridge window [mem 0xb8000000-0xb81fffff]: assigned
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.740000] pci 0000:00:00.0: bridge window [io  size 0x1000]: can't assign; no space
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.748000] pci 0000:00:00.0: bridge window [io  size 0x1000]: failed to assign
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.756000] pci 0000:00:00.0: bridge window [io  size 0x1000]: can't assign; no space
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.764000] pci 0000:00:00.0: bridge window [io  size 0x1000]: failed to assign
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.772000] pci 0000:01:00.0: BAR 0 [mem 0xb8000000-0xb81fffff 64bit]: assigned
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.776000] pci 0000:00:00.0: PCI bridge to [bus 01]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.784000] pci 0000:00:00.0:   bridge window [mem 0xb8000000-0xb81fffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.788000] pci_bus 0000:00: Some PCI device resources are unassigned, try booting with pci=realloc
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.800000] pci_bus 0000:00: resource 4 [mem 0xb8000000-0xbaffffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.804000] pci_bus 0000:01: resource 0 [io  size 0x1000]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.808000] pci_bus 0000:01: resource 1 [mem 0xb8000000-0xb81fffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.816000] pci_bus 0000:01: resource 2 [mem 0x00000000-0x000fffff pref disabled]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.824000] intel-gw-pcie 18400000.pcie: host bridge /pcie@18400000 ranges:
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.832000] intel-gw-pcie 18400000.pcie:      MEM 0x00b4000000..0x00b6ffffff -> 0x00b4000000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.840000] intel-gw-pcie 18400000.pcie: config reg[1] 0xb7000000 == cpu 0xb7000000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.840000] ; no fixup was ever needed for this devicetree
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    2.852000] intel-gw-pcie 18400000.pcie: chiptop endian 0x4c: 0x0000c221 (in bit 9 swap 1, out bit 8 swap 0)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.064000] intel-gw-pcie 18400000.pcie: PCIe Gen.2 x1 link up
+[Dec 11, 2026, 2:02:22 PM UTC] kern.err: [    3.068000] intel-gw-pcie 18400000.pcie: No iATU regions found
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.168000] intel-gw-pcie 18400000.pcie: PCIe Gen.2 x1 link up
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.172000] intel-gw-pcie 18400000.pcie: PCI host bridge to bus 0001:00
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.176000] pci_bus 0001:00: root bus resource [bus 00-07]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.184000] pci_bus 0001:00: root bus resource [mem 0xb4000000-0xb6ffffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.188000] pci 0001:00:00.0: [1bef:0030] type 01 class 0x060400 PCIe Root Port
+[Dec 11, 2026, 2:02:22 PM UTC] kern.warn: [    3.196000] pci_bus 0001:00: 2-byte config write to 0001:00:00.0 offset 0x4 may corrupt adjacent RW1C bits
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.208000] pci 0001:00:00.0: PCI bridge to [bus 01-ff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.212000] pci 0001:00:00.0:   bridge window [io  0x0000-0x0fff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.216000] pci 0001:00:00.0:   bridge window [mem 0x00000000-0x000fffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.224000] pci 0001:00:00.0:   bridge window [mem 0x00000000-0x000fffff pref]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.232000] pci 0001:00:00.0: supports D1 D2
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.236000] pci 0001:00:00.0: PME# supported from D0 D1 D3hot D3cold
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.244000] pci 0001:01:00.0: [168c:0046] type 00 class 0x028000 PCIe Endpoint
+[Dec 11, 2026, 2:02:22 PM UTC] kern.warn: [    3.248000] pci_bus 0001:01: 2-byte config write to 0001:01:00.0 offset 0x4 may corrupt adjacent RW1C bits
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.260000] pci 0001:01:00.0: BAR 0 [mem 0x00000000-0x001fffff 64bit]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.264000] pci 0001:01:00.0: PME# supported from D0 D3hot D3cold
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.272000] pci 0001:00:00.0: PCI bridge to [bus 01-07]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.276000] pci_bus 0001:01: busn_res: [bus 01-07] end is updated to 01
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.284000] pci 0001:00:00.0: disabling bridge window [mem 0x00000000-0x000fffff pref] to [bus 01] (unused)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.292000] pci 0001:00:00.0: bridge window [mem 0xb4000000-0xb41fffff]: assigned
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.300000] pci 0001:00:00.0: bridge window [io  size 0x1000]: can't assign; no space
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.308000] pci 0001:00:00.0: bridge window [io  size 0x1000]: failed to assign
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.316000] pci 0001:00:00.0: bridge window [io  size 0x1000]: can't assign; no space
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.324000] pci 0001:00:00.0: bridge window [io  size 0x1000]: failed to assign
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.332000] pci 0001:01:00.0: BAR 0 [mem 0xb4000000-0xb41fffff 64bit]: assigned
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.336000] pci 0001:00:00.0: PCI bridge to [bus 01]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.344000] pci 0001:00:00.0:   bridge window [mem 0xb4000000-0xb41fffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.348000] pci_bus 0001:00: Some PCI device resources are unassigned, try booting with pci=realloc
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.360000] pci_bus 0001:00: resource 4 [mem 0xb4000000-0xb6ffffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.364000] pci_bus 0001:01: resource 0 [io  size 0x1000]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.368000] pci_bus 0001:01: resource 1 [mem 0xb4000000-0xb41fffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.376000] pci_bus 0001:01: resource 2 [mem 0x00000000-0x000fffff pref disabled]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.384000] intel-gw-pcie 18e00000.pcie: host bridge /pcie@18e00000 ranges:
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.392000] intel-gw-pcie 18e00000.pcie:      MEM 0x00bc000000..0x00beffffff -> 0x00bc000000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.400000] intel-gw-pcie 18e00000.pcie: config reg[1] 0xbf000000 == cpu 0xbf000000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.400000] ; no fixup was ever needed for this devicetree
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.412000] intel-gw-pcie 18e00000.pcie: chiptop endian 0x4c: 0x0000c221 (in bit 13 swap 0, out bit 12 swap 0)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.624000] intel-gw-pcie 18e00000.pcie: PCIe Gen.1 x1 link up
+[Dec 11, 2026, 2:02:22 PM UTC] kern.err: [    3.628000] intel-gw-pcie 18e00000.pcie: No iATU regions found
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.632000] intel-gw-pcie 18e00000.pcie: PCIe Gen.1 x1 link up
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.640000] intel-gw-pcie 18e00000.pcie: PCI host bridge to bus 0002:00
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.644000] pci_bus 0002:00: root bus resource [bus 00-07]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.648000] pci_bus 0002:00: root bus resource [mem 0xbc000000-0xbeffffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.656000] pci 0002:00:00.0: [1bef:0030] type 01 class 0x060400 PCIe Root Port
+[Dec 11, 2026, 2:02:22 PM UTC] kern.warn: [    3.664000] pci_bus 0002:00: 2-byte config write to 0002:00:00.0 offset 0x4 may corrupt adjacent RW1C bits
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.672000] pci 0002:00:00.0: PCI bridge to [bus 01-ff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.680000] pci 0002:00:00.0:   bridge window [io  0x0000-0x0fff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.684000] pci 0002:00:00.0:   bridge window [mem 0x00000000-0x000fffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.692000] pci 0002:00:00.0:   bridge window [mem 0x00000000-0x000fffff pref]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.700000] pci 0002:00:00.0: supports D1 D2
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.704000] pci 0002:00:00.0: PME# supported from D0 D1 D3hot D3cold
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.712000] pci 0002:01:00.0: [1bef:0020] type 00 class 0x028000 PCIe Endpoint
+[Dec 11, 2026, 2:02:22 PM UTC] kern.warn: [    3.716000] pci_bus 0002:01: 2-byte config write to 0002:01:00.0 offset 0x4 may corrupt adjacent RW1C bits
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.728000] pci 0002:01:00.0: BAR 0 [mem 0x00000000-0x007fffff pref]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.732000] pci 0002:01:00.0: PME# supported from D0 D3hot D3cold
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.740000] pci 0002:00:00.0: PCI bridge to [bus 01-07]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.744000] pci_bus 0002:01: busn_res: [bus 01-07] end is updated to 01
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.752000] pci 0002:00:00.0: disabling bridge window [mem 0x00000000-0x000fffff] to [bus 01] (unused)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.760000] pci 0002:00:00.0: bridge window [mem 0xbc000000-0xbc7fffff pref]: assigned
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.768000] pci 0002:00:00.0: bridge window [io  size 0x1000]: can't assign; no space
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.776000] pci 0002:00:00.0: bridge window [io  size 0x1000]: failed to assign
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.784000] pci 0002:00:00.0: bridge window [io  size 0x1000]: can't assign; no space
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.792000] pci 0002:00:00.0: bridge window [io  size 0x1000]: failed to assign
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.796000] pci 0002:01:00.0: BAR 0 [mem 0xbc000000-0xbc7fffff pref]: assigned
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.804000] pci 0002:00:00.0: PCI bridge to [bus 01]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.812000] pci 0002:00:00.0:   bridge window [mem 0xbc000000-0xbc7fffff pref]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.816000] pci_bus 0002:00: Some PCI device resources are unassigned, try booting with pci=realloc
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.828000] pci_bus 0002:00: resource 4 [mem 0xbc000000-0xbeffffff]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.832000] pci_bus 0002:01: resource 0 [io  size 0x1000]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.836000] pci_bus 0002:01: resource 1 [mem 0x00000000-0x000fffff disabled]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    3.844000] pci_bus 0002:01: resource 2 [mem 0xbc000000-0xbc7fffff pref]
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.164000] xhci-hcd xhci-hcd.0.auto: xHCI Host Controller
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.168000] xhci-hcd xhci-hcd.0.auto: new USB bus registered, assigned bus number 1
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.176000] xhci-hcd xhci-hcd.0.auto: hcc params 0x0220f664 hci version 0x100 quirks 0x0000808002000010
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.184000] xhci-hcd xhci-hcd.0.auto: irq 104, io mem 0x1a300000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.188000] xhci-hcd xhci-hcd.0.auto: xHCI Host Controller
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.196000] xhci-hcd xhci-hcd.0.auto: new USB bus registered, assigned bus number 2
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.204000] xhci-hcd xhci-hcd.0.auto: Host supports USB 3.0 SuperSpeed
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.212000] hub 1-0:1.0: USB hub found
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.212000] hub 1-0:1.0: 1 port detected
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.216000] usb usb2: We don't know the algorithms for LPM for this host, disabling LPM.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.224000] hub 2-0:1.0: USB hub found
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.228000] hub 2-0:1.0: 1 port detected
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.556000] xhci-hcd xhci-hcd.1.auto: xHCI Host Controller
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.560000] xhci-hcd xhci-hcd.1.auto: new USB bus registered, assigned bus number 3
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.568000] xhci-hcd xhci-hcd.1.auto: hcc params 0x0220f664 hci version 0x100 quirks 0x0000808002000010
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.576000] xhci-hcd xhci-hcd.1.auto: irq 105, io mem 0x1a500000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.580000] xhci-hcd xhci-hcd.1.auto: xHCI Host Controller
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.588000] xhci-hcd xhci-hcd.1.auto: new USB bus registered, assigned bus number 4
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.596000] xhci-hcd xhci-hcd.1.auto: Host supports USB 3.0 SuperSpeed
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.604000] hub 3-0:1.0: USB hub found
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.604000] hub 3-0:1.0: 1 port detected
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.608000] usb usb4: We don't know the algorithms for LPM for this host, disabling LPM.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.616000] hub 4-0:1.0: USB hub found
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    4.620000] hub 4-0:1.0: 1 port detected
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    4.624000] UBI: auto-attach mtd4
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    4.628000] ubi0: attaching mtd4
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    4.908000] random: crng init done
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    5.140000] ubi0: scanning is finished
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    5.204000] ubi0: attached mtd4 (name "ubi", size 491 MiB)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    5.208000] ubi0: PEB size: 262144 bytes (256 KiB), LEB size: 258048 bytes
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    5.216000] ubi0: min./max. I/O unit sizes: 4096/4096, sub-page size 1024
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    5.220000] ubi0: VID header offset: 1024 (aligned 1024), data offset: 4096
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    5.228000] ubi0: good PEBs: 1961, bad PEBs: 3, corrupted PEBs: 0
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    5.236000] ubi0: user volume: 3, internal volumes: 1, max. volumes count: 128
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    5.240000] ubi0: max/mean erase counter: 6/4, WL threshold: 4096, image sequence number: 180823089
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    5.252000] ubi0: available PEBs: 0, total reserved PEBs: 1961, PEBs reserved for bad PEB handling: 37
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    5.260000] ubi0: background thread "ubi_bgt0d" started, PID 472
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    5.260000] block ubiblock0_0: created from ubi0:0(rootfs)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    5.272000] ubiblock: device ubiblock0_0 (rootfs) set to be root filesystem
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    5.280000] clk: Disabling unused clocks
+[Dec 11, 2026, 2:02:22 PM UTC] kern.warn: [    5.284000] check access for rdinit=/init failed: -2, ignoring
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    5.300000] VFS: Mounted root (squashfs filesystem) readonly on device 254:0.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    5.312000] Freeing unused kernel: 1300k freed
+[Dec 11, 2026, 2:02:22 PM UTC] kern.warn: [    5.316000] This architecture does not have kernel memory protection.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    5.320000] Run /sbin/init as init process
+[Dec 11, 2026, 2:02:22 PM UTC] kern.debug: [    5.324000]   with arguments:
+[Dec 11, 2026, 2:02:22 PM UTC] kern.debug: [    5.324000]     /sbin/init
+[Dec 11, 2026, 2:02:22 PM UTC] kern.debug: [    5.324000]   with environment:
+[Dec 11, 2026, 2:02:22 PM UTC] kern.debug: [    5.324000]     HOME=/
+[Dec 11, 2026, 2:02:22 PM UTC] kern.debug: [    5.324000]     TERM=linux
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [    6.232000] init: Console is alive
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [    6.232000] init: - watchdog -
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [    8.200000] kmodloader: loading kernel modules from /etc/modules-boot.d/*
+[Dec 11, 2026, 2:02:22 PM UTC] kern.warn: [    8.328000] gpio_button_hotplug: loading out-of-tree module taints kernel.
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [    8.348000] SCSI subsystem initialized
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    8.896000] gswip-xrx500 1c000000.switch: configuring for fixed/internal link mode
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    8.904000] gswip-xrx500 1c000000.switch: Link is Up - 1Gbps/Full - flow control off
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    8.912000] gswip-xrx500 1c000000.switch lan4 (uninitialized): PHY [1c000000.switch-mii:02] driver [Intel XWAY PHY11G (xRX v1.2 integrated)] (irq=POLL)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    8.928000] gswip-xrx500 1c000000.switch lan3 (uninitialized): PHY [1c000000.switch-mii:03] driver [Intel XWAY PHY11G (xRX v1.2 integrated)] (irq=POLL)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    8.948000] gswip-xrx500 1c000000.switch lan2 (uninitialized): PHY [1c000000.switch-mii:04] driver [Intel XWAY PHY11G (xRX v1.2 integrated)] (irq=POLL)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    8.964000] gswip-xrx500 1c000000.switch lan1 (uninitialized): PHY [1c000000.switch-mii:05] driver [Intel XWAY PHY11G (xRX v1.2 integrated)] (irq=POLL)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    8.976000] xrx500-cbm 1e700000.ethernet:ethernet@0 cbm0: entered promiscuous mode
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    8.984000] DSA: tree 0 setup
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    8.988000] gswip-xrx500 1c000000.switch: probed GSWIP version 30 mod 0
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    9.088000] gswip-xrx500 1a000000.switch: configuring for fixed/internal link mode
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    9.096000] gswip-xrx500 1a000000.switch: Link is Up - 1Gbps/Full - flow control off
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    9.100000] gswip-xrx500 1a000000.switch wan (uninitialized): PHY [1a000000.switch-mii:01] driver [Intel XWAY PHY11G (xRX v1.2 integrated)] (irq=POLL)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    9.116000] xrx500-cbm 1e700000.ethernet:ethernet@1 cbm1: entered promiscuous mode
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    9.124000] DSA: tree 1 setup
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    9.124000] gswip-xrx500 1a000000.switch: probed GSWIP version 30 mod 0
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    9.136000] lgm-ssoled 16d00000.ssogpio: sso LED init success!
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    9.152000] usbcore: registered new interface driver usb-storage
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [    9.156000] usbcore: registered new interface driver uas
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [    9.164000] kmodloader: done loading kernel modules from /etc/modules-boot.d/*
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [    9.180000] init: - preinit -
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [   14.604000] xrx500-cbm 1e700000.ethernet:ethernet@0 cbm0: receive ring at 0x21917000: 256 descriptors of 1544 bytes, offset 0
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [   14.616000] xrx500-cbm 1e700000.ethernet:ethernet@0 cbm0: receive channel taken, engine at 0x21917000
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [   14.624000] gswip-xrx500 1c000000.switch lan1: configuring for phy/internal link mode
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [   18.716000] gswip-xrx500 1c000000.switch lan1: Link is Up - 1Gbps/Full - flow control rx/tx
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   19.036000] mount_root: loading kmods from internal overlay
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   19.060000] kmodloader: loading kernel modules from //etc/modules-boot.d/*
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   19.068000] kmodloader: done loading kernel modules from //etc/modules-boot.d/*
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   19.264000] block: no fstab configuration found, skipping
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [   19.276000] UBIFS (ubi0:1): Mounting in unauthenticated mode
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [   19.280000] UBIFS (ubi0:1): background thread "ubifs_bgt0_1" started, PID 700
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [   19.704000] UBIFS (ubi0:1): recovery needed
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [   20.508000] UBIFS (ubi0:1): recovery completed
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [   20.512000] UBIFS (ubi0:1): UBIFS: mounted UBI device 0, volume 1, name "rootfs_data"
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [   20.516000] UBIFS (ubi0:1): LEB size: 258048 bytes (252 KiB), min./max. I/O unit sizes: 4096 bytes/4096 bytes
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [   20.528000] UBIFS (ubi0:1): FS size: 486162432 bytes (463 MiB, 1884 LEBs), max 1896 LEBs, journal size 24256512 bytes (23 MiB, 94 LEBs)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [   20.540000] UBIFS (ubi0:1): reserved for root: 4952683 bytes (4836 KiB)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [   20.548000] UBIFS (ubi0:1): media format: w5/r0 (latest is w5/r0), UUID XXXXXXXXXXXXXXXXXXX, small LPT model
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   20.564000] block: attempting to load /tmp/ubifs_cfg/upper/etc/config/fstab
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   20.568000] block: extroot: not configured
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [   20.572000] UBIFS (ubi0:1): un-mount UBI device 0
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [   20.576000] UBIFS (ubi0:1): background thread "ubifs_bgt0_1" stops
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [   20.596000] UBIFS (ubi0:1): Mounting in unauthenticated mode
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [   20.600000] UBIFS (ubi0:1): background thread "ubifs_bgt0_1" started, PID 703
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [   21.472000] UBIFS (ubi0:1): UBIFS: mounted UBI device 0, volume 1, name "rootfs_data"
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [   21.480000] UBIFS (ubi0:1): LEB size: 258048 bytes (252 KiB), min./max. I/O unit sizes: 4096 bytes/4096 bytes
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [   21.488000] UBIFS (ubi0:1): FS size: 486162432 bytes (463 MiB, 1884 LEBs), max 1896 LEBs, journal size 24256512 bytes (23 MiB, 94 LEBs)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [   21.500000] UBIFS (ubi0:1): reserved for root: 4952683 bytes (4836 KiB)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.notice: [   21.508000] UBIFS (ubi0:1): media format: w5/r0 (latest is w5/r0), UUID XXXXXXXXXXXXXXXXXX, small LPT model
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   21.524000] mount_root: loading kmods from internal overlay
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   21.544000] kmodloader: loading kernel modules from /tmp/overlay/upper/etc/modules-boot.d/*
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   21.556000] kmodloader: done loading kernel modules from /tmp/overlay/upper/etc/modules-boot.d/*
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   21.592000] block: attempting to load /tmp/overlay/upper/etc/config/fstab
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   21.600000] block: extroot: not configured
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   21.604000] block: attempting to load /tmp/ubifs_cfg/upper/etc/config/fstab
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   21.612000] block: extroot: not configured
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   21.616000] mount_root: switching to ubifs overlay
+[Dec 11, 2026, 2:02:22 PM UTC] user.warn: [   21.632000] urandom-seed: Seeding with /etc/urandom.seed
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [   21.792000] gswip-xrx500 1c000000.switch lan1: Link is Down
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   21.808000] procd: - early -
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   21.812000] procd: - watchdog -
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   22.448000] procd: - watchdog -
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   22.452000] procd: - ubus -
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   22.548000] procd: - init -
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   24.084000] urngd: v1.0.2 started.
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   24.140000] kmodloader: loading kernel modules from /etc/modules.d/*
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [   24.916000] Loading modules backported from Linux version v7.2-0-g8d3ae59288f1
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [   24.924000] Backport generated by backports.git v5.15.58-1-198-g2580fa90cb79
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [   25.192000] PPP generic driver version 2.4.2
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [   25.200000] NET: Registered PF_PPPOX protocol family
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [   25.228000] ath10k_pci 0000:01:00.0: enabling device (0000 -> 0002)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [   25.232000] ath10k_pci 0000:01:00.0: pci irq legacy oper_irq_mode 1 irq_mode 0 reset_mode 0
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [   26.468000] ath10k_pci 0000:01:00.0: qca9984/qca9994 hw1.0 target 0x01000000 chip_id 0x00000000 sub 168c:cafe
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [   26.476000] ath10k_pci 0000:01:00.0: kconfig debug 0 debugfs 1 tracing 0 dfs 1 testmode 0
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [   26.496000] ath10k_pci 0000:01:00.0: firmware ver 10.4-3.9.0.2-00157 api 5 features no-p2p,mfp,peer-flow-ctrl,btcoex-param,allows-mesh-bcast,no-ps,peer-fixed-rate,iram-recovery crc32 6cdc6ff9
+[Dec 11, 2026, 2:02:22 PM UTC] kern.err: [   28.788000] ath10k_pci 0000:01:00.0: failed to fetch board data for bus=pci,vendor=168c,device=0046,subsystem-vendor=168c,subsystem-device=cafe from ath10k/QCA9984/hw1.0/board-2.bin
+[Dec 11, 2026, 2:02:22 PM UTC] kern.err: [   29.068000] ath10k_pci 0000:01:00.0: failed to fetch board-2.bin or board.bin from ath10k/QCA9984/hw1.0
+[Dec 11, 2026, 2:02:22 PM UTC] kern.err: [   29.076000] ath10k_pci 0000:01:00.0: failed to fetch board file: -12
+[Dec 11, 2026, 2:02:22 PM UTC] kern.err: [   29.080000] ath10k_pci 0000:01:00.0: could not probe fw (-12)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [   29.088000] ath10k_pci 0001:01:00.0: enabling device (0000 -> 0002)
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [   29.096000] ath10k_pci 0001:01:00.0: pci irq legacy oper_irq_mode 1 irq_mode 0 reset_mode 0
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [   29.696000] ath10k_pci 0001:01:00.0: qca9984/qca9994 hw1.0 target 0x01000000 chip_id 0x00000000 sub 168c:cafe
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [   29.704000] ath10k_pci 0001:01:00.0: kconfig debug 0 debugfs 1 tracing 0 dfs 1 testmode 0
+[Dec 11, 2026, 2:02:22 PM UTC] kern.info: [   29.728000] ath10k_pci 0001:01:00.0: firmware ver 10.4-3.9.0.2-00157 api 5 features no-p2p,mfp,peer-flow-ctrl,btcoex-param,allows-mesh-bcast,no-ps,peer-fixed-rate,iram-recovery crc32 6cdc6ff9
+[Dec 11, 2026, 2:02:22 PM UTC] kern.err: [   32.000000] ath10k_pci 0001:01:00.0: failed to fetch board data for bus=pci,vendor=168c,device=0046,subsystem-vendor=168c,subsystem-device=cafe from ath10k/QCA9984/hw1.0/board-2.bin
+[Dec 11, 2026, 2:02:22 PM UTC] kern.err: [   32.280000] ath10k_pci 0001:01:00.0: failed to fetch board-2.bin or board.bin from ath10k/QCA9984/hw1.0
+[Dec 11, 2026, 2:02:22 PM UTC] kern.err: [   32.288000] ath10k_pci 0001:01:00.0: failed to fetch board file: -12
+[Dec 11, 2026, 2:02:22 PM UTC] kern.err: [   32.296000] ath10k_pci 0001:01:00.0: could not probe fw (-12)
+[Dec 11, 2026, 2:02:22 PM UTC] user.info: [   32.316000] kmodloader: done loading kernel modules from /etc/modules.d/*
+[Dec 11, 2026, 2:02:23 PM UTC] user.notice: dnsmasq: DNS rebinding protection is active, will discard upstream RFC1918 responses!
+[Dec 11, 2026, 2:02:23 PM UTC] user.notice: dnsmasq: Allowing 127.0.0.0/8 responses
+[Dec 11, 2026, 2:02:24 PM UTC] daemon.info: dnsmasq[1]: started, version 2.93 cachesize 1000
+[Dec 11, 2026, 2:02:24 PM UTC] daemon.info: dnsmasq[1]: DNS service limited to local subnets
+[Dec 11, 2026, 2:02:24 PM UTC] daemon.info: dnsmasq[1]: compile time options: IPv6 GNU-getopt no-DBus UBus no-i18n no-IDN DHCP no-DHCPv6 no-Lua TFTP no-conntrack no-ipset no-nftset no-auth no-DNSSEC no-ID loop-detect inotify dumpfile
+[Dec 11, 2026, 2:02:24 PM UTC] daemon.info: dnsmasq[1]: UBus support enabled: connected to system bus
+[Dec 11, 2026, 2:02:24 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[Dec 11, 2026, 2:02:24 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[Dec 11, 2026, 2:02:24 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[Dec 11, 2026, 2:02:24 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[Dec 11, 2026, 2:02:24 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[Dec 11, 2026, 2:02:24 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[Dec 11, 2026, 2:02:24 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[Dec 11, 2026, 2:02:24 PM UTC] daemon.warn: dnsmasq[1]: no servers found in /tmp/resolv.conf.d/resolv.conf.auto, will retry
+[Dec 11, 2026, 2:02:24 PM UTC] daemon.info: dnsmasq[1]: read /etc/hosts - 12 names
+[Dec 11, 2026, 2:02:24 PM UTC] daemon.info: dnsmasq[1]: read /tmp/hosts/dhcp.cfg01411c - 0 names
+[Dec 11, 2026, 2:02:24 PM UTC] authpriv.info: dropbear[1565]: Not backgrounding
+[Dec 11, 2026, 2:02:27 PM UTC] user.notice: : Added device handler type: vrf
+[Dec 11, 2026, 2:02:27 PM UTC] user.notice: : Added device handler type: bonding
+[Dec 11, 2026, 2:02:27 PM UTC] user.notice: : Added device handler type: 8021ad
+[Dec 11, 2026, 2:02:27 PM UTC] user.notice: : Added device handler type: 8021q
+[Dec 11, 2026, 2:02:27 PM UTC] user.notice: : Added device handler type: macvlan
+[Dec 11, 2026, 2:02:27 PM UTC] user.notice: : Added device handler type: veth
+[Dec 11, 2026, 2:02:27 PM UTC] user.notice: : Added device handler type: bridge
+[Dec 11, 2026, 2:02:27 PM UTC] user.notice: : Added device handler type: Network device
+[Dec 11, 2026, 2:02:27 PM UTC] user.notice: : Added device handler type: tunnel
+[Dec 11, 2026, 2:02:28 PM UTC] daemon.notice: wpa_supplicant[1677]: Successfully initialized wpa_supplicant
+[Dec 11, 2026, 2:02:29 PM UTC] daemon.notice: procd: /etc/rc.d/S50uhttpd: 4+0 records in
+[Dec 11, 2026, 2:02:29 PM UTC] daemon.notice: procd: /etc/rc.d/S50uhttpd: 4+0 records out
+[Dec 11, 2026, 2:02:29 PM UTC] daemon.notice: hostapd: Set MLD config: [ ]
+[Dec 11, 2026, 2:02:29 PM UTC] daemon.notice: wpa_supplicant[1677]: Set MLD config: [ ]
+[Dec 11, 2026, 2:02:30 PM UTC] user.notice: ucitrack: Setting up /etc/config/luci-splash reload dependency on /etc/config/firewall
+[Dec 11, 2026, 2:02:30 PM UTC] user.notice: ucitrack: Setting up /etc/config/qos reload dependency on /etc/config/firewall
+[Dec 11, 2026, 2:02:30 PM UTC] user.notice: ucitrack: Setting up /etc/config/miniupnpd reload dependency on /etc/config/firewall
+[Dec 11, 2026, 2:02:30 PM UTC] daemon.notice: hostapd: Set MLD config: [ ]
+[Dec 11, 2026, 2:02:30 PM UTC] daemon.notice: wpa_supplicant[1677]: Set MLD config: [ ]
+[Dec 11, 2026, 2:02:30 PM UTC] user.notice: ucitrack: Setting up /etc/config/odhcpd reload dependency on /etc/config/dhcp
+[Dec 11, 2026, 2:02:30 PM UTC] user.notice: ucitrack: Setting up /etc/config/dhcp reload dependency on /etc/config/network
+[Dec 11, 2026, 2:02:30 PM UTC] user.notice: ucitrack: Setting up /etc/config/network reload dependency on /etc/config/wireless
+[Dec 11, 2026, 2:02:30 PM UTC] user.notice: ucitrack: Setting up non-init /etc/config/fstab reload handler: /sbin/block mount
+[Dec 11, 2026, 2:02:30 PM UTC] user.notice: ucitrack: Setting up /etc/config/system reload trigger for non-procd /etc/init.d/led
+[Dec 11, 2026, 2:02:31 PM UTC] user.notice: ucitrack: Setting up /etc/config/luci_statistics reload dependency on /etc/config/system
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   41.880000] xrx500-cbm 1e700000.ethernet:ethernet@0 cbm0: receive ring at 0x21967000: 256 descriptors of 1544 bytes, offset 0
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   41.892000] xrx500-cbm 1e700000.ethernet:ethernet@0 cbm0: receive channel taken, engine at 0x21967000
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   41.904000] gswip-xrx500 1c000000.switch lan1: configuring for phy/internal link mode
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   41.916000] br-lan: port 1(lan1) entered blocking state
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   41.920000] br-lan: port 1(lan1) entered disabled state
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   41.924000] gswip-xrx500 1c000000.switch lan1: entered allmulticast mode
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   41.928000] xrx500-cbm 1e700000.ethernet:ethernet@0 cbm0: entered allmulticast mode
+[Dec 11, 2026, 2:02:31 PM UTC] user.notice: ucitrack: Setting up /etc/config/dhcp reload dependency on /etc/config/system
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   41.964000] gswip-xrx500 1c000000.switch lan1: entered promiscuous mode
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.notice: netifd: Interface 'lan' is enabled
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.notice: netifd: Interface 'lan' is setting up now
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.notice: netifd: Interface 'lan' is now up
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.info: dnsmasq[1]: reading /tmp/resolv.conf.d/resolv.conf.auto
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   41.988000] gswip-xrx500 1c000000.switch lan2: configuring for phy/internal link mode
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   41.996000] br-lan: port 2(lan2) entered blocking state
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   42.000000] br-lan: port 2(lan2) entered disabled state
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   42.008000] gswip-xrx500 1c000000.switch lan2: entered allmulticast mode
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   42.040000] gswip-xrx500 1c000000.switch lan2: entered promiscuous mode
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   42.048000] gswip-xrx500 1c000000.switch lan3: configuring for phy/internal link mode
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   42.060000] br-lan: port 3(lan3) entered blocking state
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   42.064000] br-lan: port 3(lan3) entered disabled state
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   42.068000] gswip-xrx500 1c000000.switch lan3: entered allmulticast mode
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   42.104000] gswip-xrx500 1c000000.switch lan3: entered promiscuous mode
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   42.116000] gswip-xrx500 1c000000.switch lan4: configuring for phy/internal link mode
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   42.124000] br-lan: port 4(lan4) entered blocking state
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   42.128000] br-lan: port 4(lan4) entered disabled state
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   42.136000] gswip-xrx500 1c000000.switch lan4: entered allmulticast mode
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   42.168000] gswip-xrx500 1c000000.switch lan4: entered promiscuous mode
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   42.176000] br-lan: port 1(lan1) entered disabled state
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.notice: netifd: Interface 'loopback' is enabled
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.notice: netifd: Interface 'loopback' is setting up now
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.notice: netifd: Interface 'loopback' is now up
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   42.192000] xrx500-cbm 1e700000.ethernet:ethernet@1 cbm1: receive ring at 0x21b32000: 256 descriptors of 1544 bytes, offset 0
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   42.204000] xrx500-cbm 1e700000.ethernet:ethernet@1 cbm1: receive channel taken, engine at 0x21b32000
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.notice: netifd: Interface 'wan' is enabled
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.notice: netifd: Interface 'wan6' is enabled
+[Dec 11, 2026, 2:02:31 PM UTC] kern.info: [   42.216000] gswip-xrx500 1a000000.switch wan: configuring for phy/internal link mode
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.notice: wpa_supplicant[1677]: Start pending MLD interfaces
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.notice: netifd: Network device 'cbm0' link is up
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.notice: netifd: Network device 'lo' link is up
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.notice: netifd: Interface 'loopback' has link connectivity
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.notice: netifd: Network device 'cbm1' link is up
+[Dec 11, 2026, 2:02:31 PM UTC] user.notice: firewall: Reloading firewall due to ifup of lan (br-lan)
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.notice: procd: /etc/rc.d/S96led: setting up led wifi
+[Dec 11, 2026, 2:02:31 PM UTC] daemon.notice: procd: /etc/rc.d/S96led: Skipping trigger 'phy0tpt' for led 'wifi' due to missing kernel module
+[Dec 11, 2026, 2:02:32 PM UTC] daemon.notice: procd: /etc/rc.d/S96led: setting up led WAN
+[Dec 11, 2026, 2:02:32 PM UTC] daemon.info: dnsmasq[1]: read /etc/hosts - 12 names
+[Dec 11, 2026, 2:02:32 PM UTC] daemon.info: dnsmasq[1]: read /tmp/hosts/dhcp.cfg01411c - 0 names
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: procd: - init complete -
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: inotify: /tmp/hosts/dhcp.cfg01411c new or modified
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: read /tmp/hosts/dhcp.cfg01411c - 0 names
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: exiting on receipt of SIGTERM
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq: jail (1514) exited with exit: 0
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: started, version 2.93 cachesize 1000
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: DNS service limited to local subnets
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: compile time options: IPv6 GNU-getopt no-DBus UBus no-i18n no-IDN DHCP no-DHCPv6 no-Lua TFTP no-conntrack no-ipset no-nftset no-auth no-DNSSEC no-ID loop-detect inotify dumpfile
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: UBus support enabled: connected to system bus
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: reading /tmp/resolv.conf.d/resolv.conf.auto
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for test
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for onion
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for localhost
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for local
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for invalid
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for bind
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: using only locally-known addresses for lan
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: read /etc/hosts - 12 names
+[Dec 11, 2026, 2:02:33 PM UTC] daemon.info: dnsmasq[1]: read /tmp/hosts/dhcp.cfg01411c - 0 names
+[Dec 11, 2026, 2:02:35 PM UTC] kern.info: [   46.012000] gswip-xrx500 1c000000.switch lan1: Link is Up - 1Gbps/Full - flow control rx/tx
+[Dec 11, 2026, 2:02:35 PM UTC] kern.info: [   46.016000] br-lan: port 1(lan1) entered blocking state
+[Dec 11, 2026, 2:02:35 PM UTC] daemon.notice: netifd: Network device 'lan1' link is up
+[Dec 11, 2026, 2:02:37 PM UTC] kern.info: [   48.732000] br-lan: port 1(lan1) entered learning state
+[Dec 11, 2026, 2:02:37 PM UTC] kern.info: [   48.736000] br-lan: port 1(lan1) entered forwarding state
+[Dec 11, 2026, 2:02:37 PM UTC] daemon.notice: netifd: bridge 'br-lan' link is up
+[Dec 11, 2026, 2:02:37 PM UTC] daemon.notice: netifd: Interface 'lan' has link connectivity
